@@ -1,7 +1,7 @@
 {
-  "content_manifest_hash": "529d8aa117f49436de2c356e4ad681acb940392bb7116f52ac0a9367689ead41",
+  "content_manifest_hash": "276d700207e9e3e10183ce2dc52595f9b946aa86f76255c3b0a603dd2cb562b7",
   "schema_version": 1,
-  "source_commit": "d34141e6a1d160849dd70effab61bafa5f2aae98",
+  "source_commit": "7555d27ac2314c13b5a66923e10cf5ab71b98b26",
   "source_repository": "amirbena/code-review-skill",
-  "version": "3.5.1"
+  "version": "3.5.2"
 }
